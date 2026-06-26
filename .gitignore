@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment files
+.env
+server/.env
+
+# Build folders
+build/
+
+# Coverage
+coverage/
